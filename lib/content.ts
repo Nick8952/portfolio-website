@@ -341,7 +341,7 @@ export const preise: readonly Preis[] = [
 ]
 
 export const betrieb = {
-  satz: 'Hosting, Sicherheitsupdates und kleine Anpassungen: ab CHF 19 pro Monat. Ohne Abo CHF 90 pro Stunde. Laufzeit höchstens zwölf Monate.',
+  satz: 'Hosting, Sicherheitsupdates und kleine Anpassungen: ab CHF 19 pro Monat. Ohne Abo CHF 120 pro Stunde. Laufzeit höchstens zwölf Monate.',
   /** Nick ist nicht im MwSt-Register (Auskunft 11.11.2026). */
   hinweis:
     'Preise in CHF. Ich bin nicht mehrwertsteuerpflichtig; es wird keine MwSt. verrechnet. Der genaue Betrag steht nach dem Gespräch schriftlich fest.',
